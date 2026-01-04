@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: general-pluto-svc
+  namespace: general-pluto
+spec:
+  selector:
+    app: general-pluto
+  type: ClusterIP
+  ports:
+    - name: general-pluto-svc-http-port
+      port: 8080
+      targetPort: 8080
+
